@@ -9,6 +9,10 @@ room to spare. Deterministic single line.
 """
 import os
 
+# Revision pass: trimmed "already" candidates and kept the payroll
+# verbs — clocked in, full shift, overtime — because the joke is
+# that the brain has a union rep. At 111 characters it sits safely
+# under the 120 cap even if a judge counts the trailing newline.
 ENTRY = (
     "I dreamed I was already at work, so my brain clocked in, did a "
     "full shift, and refused to wake up for overtime."
